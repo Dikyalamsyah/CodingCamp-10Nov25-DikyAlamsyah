@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DIKY ALAMSYAH - Coding Camp</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="container">
+      <h1>DIKY ALAMSYAH</h1>
+      <p class="subtitle">Mini Project Software Engineering Coding Camp</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- FORM INPUT TO-DO -->
+    <section class="card" id="form-section">
+      <h2>Tambah To-Do</h2>
+      <form id="todo-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="task-input">
+              Judul To-Do<span class="required">*</span>
+            </label>
+            <input
+              type="text"
+              id="task-input"
+              placeholder="Contoh: Mengerjakan tugas Coding Camp"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="date-input">
+              Tanggal<span class="required">*</span>
+            </label>
+            <input type="date" id="date-input" />
+          </div>
+        </div>
+
+        <p id="form-error" class="error-message"></p>
+
+        <button type="submit" class="btn primary">Tambah</button>
+      </form>
+    </section>
+
+    <!-- FILTER & CLEAR -->
+    <section class="card" id="controls-section">
+      <div class="controls-row">
+        <div class="filter-group">
+          <label for="filter-select">Filter</label>
+          <select id="filter-select">
+            <option value="all">Semua</option>
+            <option value="pending">Belum selesai</option>
+            <option value="completed">Selesai</option>
+          </select>
+        </div>
+
+        <button id="clear-all-btn" class="btn danger">Hapus Semua</button>
+      </div>
+    </section>
+
+    <!-- LIST TO-DO -->
+    <section class="card" id="list-section">
+      <h2>Daftar To-Do</h2>
+
+      <!-- STATISTIK -->
+      <div class="stats-row">
+        <div class="stat-box">
+          <span class="stat-label">Total</span>
+          <span id="total-count" class="stat-value">0</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Selesai</span>
+          <span id="completed-count" class="stat-value">0</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Belum selesai</span>
+          <span id="pending-count" class="stat-value">0</span>
+        </div>
+      </div>
+
+      <!-- TABEL TO-DO -->
+      <div class="table-wrapper">
+        <table class="todo-table">
+          <thead>
+            <tr>
+              <th>To-Do</th>
+              <th>Tanggal</th>
+              <th>Status</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="todo-table-body">
+    
+          </tbody>
+        </table>
+      </div>
+
+      <p id="empty-message" class="empty-message">
+        Belum ada to-do. Silakan tambahkan dari form di atas.
+      </p>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <div class="container">
+      <p>&copy; 2025 Coding Camp revo • Diky Alamsyah</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
